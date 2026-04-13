@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Juma | Full Stack Developer in Training</title>
+  <link rel="stylesheet" href="styles.css" >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;1,300&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">AJ.DEV</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact" class="nav-cta">Say Hello 👋</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#resume" class="mobile-link">Resume</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-content">
+      <p class="hero-greeting fade-up">Hi there, I'm</p>
+      <h1 class="hero-name fade-up delay-1">Alex Juma<span class="dot">.</span></h1>
+      <h2 class="hero-title fade-up delay-2">Full Stack Developer <em>in Training</em></h2>
+      <p class="hero-sub fade-up delay-3">
+        Self-taught. Curious. Building real things with HTML, CSS & JavaScript —
+        one project at a time.
+      </p>
+      <div class="hero-actions fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-scroll fade-up delay-5">
+        <span>scroll down</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-avatar fade-up delay-2">
+      <div class="avatar-ring"></div>
+      <div class="avatar-circle">
+        <span class="avatar-emoji">👨‍💻</span>
+      </div>
+      <div class="avatar-badge">Open to Internships</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">about me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-heading">A developer who loves <em>learning by building</em></h2>
+          <p>
+            I'm a self-taught developer, working hard to break into the tech industry. 
+            I started coding out of pure curiosity — and I haven't stopped since.
+          </p>
+          <p>
+            My focus is on the fundamentals: clean HTML structure, expressive CSS, and interactive JavaScript. 
+            I'm actively leveling up toward React.js, Node.js, and full stack development.
+          </p>
+          <p>
+            I bring a growth mindset to every challenge. Whether it's debugging a tricky layout or 
+            learning a new concept from scratch, I show up ready to figure it out.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="4">0</span><span>+</span>
+              <p>Projects Built</p>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span>
+              <p>Core Skills</p>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="100">0</span><span>%</span>
+              <p>Self-Taught</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-card">
+            <div class="card-top">
+              <span class="card-icon">🌱</span>
+              <span class="card-status">Currently Learning</span>
+            </div>
+            <ul class="card-list">
+              <li>React.js fundamentals</li>
+              <li>Node.js & Express</li>
+              <li>Git & GitHub workflows</li>
+              <li>REST APIs & JSON</li>
+            </ul>
+            <hr class="card-divider">
+            <div class="card-top">
+              <span class="card-icon">🎯</span>
+              <span class="card-status">Goals</span>
+            </div>
+            <ul class="card-list">
+              <li>Land a tech internship</li>
+              <li>Ship a full stack app</li>
+              <li>Grow my GitHub portfolio</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">what i work with</div>
+      <h2 class="section-heading centered">My <em>Skill Set</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon">🌐</div>
+          <h3>HTML5</h3>
+          <p>Semantic markup, accessibility best practices, and well-structured layouts.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-level">Comfortable</span>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon">🎨</div>
+          <h3>CSS3</h3>
+          <p>Responsive design, Flexbox, Grid, animations, and custom properties.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-level">Comfortable</span>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, events, fetch API, ES6+ syntax, and async patterns.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-level">Growing</span>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon">⚛️</div>
+          <h3>React.js</h3>
+          <p>Learning components, props, state, and hooks. Building small React apps.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="35"></div></div>
+          <span class="skill-level">Learning</span>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon">🟢</div>
+          <h3>Node.js</h3>
+          <p>Basic server setup, routing with Express, and handling form submissions.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="30"></div></div>
+          <span class="skill-level">Learning</span>
+        </div>
+
+        <div class="skill-card" data-aos>
+          <div class="skill-icon">🐙</div>
+          <h3>Git & GitHub</h3>
+          <p>Version control basics, committing, pushing, and managing repositories.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          <span class="skill-level">Growing</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">what i've built</div>
+      <h2 class="section-heading centered">Featured <em>Projects</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card" data-aos>
+          <div class="project-img project-img-counter">
+            <span class="project-emoji">🛒</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <h3>CounterApp</h3>
+            <p>A lightweight interactive web application built with HTML, CSS, and JavaScript that allows users to increment, decrement, and reset a counter in real time. Demonstrates core DOM manipulation, event handling, and dynamic UI updates — foundational skills of modern front-end development.</p>
+            <div class="project-links">
+              <a href="https://aj13405312.github.io/counterApp/" class="proj-link">Live Demo →</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="proj-link ghost">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card featured" data-aos>
+          <div class="project-img project-img-birthday">
+            <span class="project-emoji">📋</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <h3>Birthday webpage</h3>
+            <p>A personalized, animated celebration webpage crafted with HTML and CSS, featuring a festive design with visual effects and a warm user experience. Showcases creative front-end design skills including CSS animations, layout styling, and attention to detail in building engaging, themed web experiences.</p>
+            <div class="project-links">
+              <a href="https://aj13405312.github.io/counterApp/" class="proj-link">Live Demo →</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="proj-link ghost">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos>
+          <div class="project-img project-img-blackjack">
+            <span class="project-emoji">🌤️</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span>Vanilla JavaScript</span><span>HTML</span><span>CSS</span>
+            </div>
+            <h3>Blackjack Game</h3>
+            <p>A fully functional browser-based Blackjack card game built with vanilla JavaScript, HTML, and CSS. Features core game logic including card dealing, hand evaluation, win/loss conditions, and score tracking — demonstrating strong JavaScript fundamentals, conditional logic, and interactive UI design.</p>
+            <div class="project-links">
+              <a href="https://aj13405312.github.io/counterApp/" class="proj-link">Live Demo →</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="proj-link ghost">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="projects-cta">
+        <a href="https://aj13405312.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View All on GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="resume section" id="resume">
+    <div class="container">
+      <div class="section-label">my journey</div>
+      <h2 class="section-heading centered">Interactive <em>Resume</em></h2>
+      <div class="resume-layout">
+        <div class="resume-timeline">
+          <h3 class="timeline-title">📚 Education & Learning</h3>
+          <div class="timeline">
+
+            <div class="timeline-item" data-aos>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024 – Present</span>
+                <h4>Self-Directed Web Development</h4>
+                <p>Learning HTML, CSS, and JavaScript through online courses, documentation, and building real projects. Actively studying React.js and Node.js.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2023 – Present</span>
+                <h4>High School Student</h4>
+                <p>Balancing academics with self-teaching in software development, pursuing a passion for technology and building things on the web.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos>
+              <div class="timeline-dot future"></div>
+              <div class="timeline-content future">
+                <span class="timeline-date">Coming Soon</span>
+                <h4>Tech Internship 🎯</h4>
+                <p>Actively applying for junior developer and tech internship opportunities to gain real-world experience.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="resume-right">
+          <h3 class="timeline-title">🛠️ Technical Skills</h3>
+          <div class="resume-skills-list">
+            <div class="rs-item"><span>HTML5 / CSS3</span><div class="rs-bar"><div style="width:85%"></div></div></div>
+            <div class="rs-item"><span>JavaScript (ES6+)</span><div class="rs-bar"><div style="width:70%"></div></div></div>
+            <div class="rs-item"><span>Responsive Design</span><div class="rs-bar"><div style="width:80%"></div></div></div>
+            <div class="rs-item"><span>Git / GitHub</span><div class="rs-bar"><div style="width:60%"></div></div></div>
+            <div class="rs-item"><span>React.js (Learning)</span><div class="rs-bar"><div style="width:35%"></div></div></div>
+            <div class="rs-item"><span>Node.js (Learning)</span><div class="rs-bar"><div style="width:30%"></div></div></div>
+          </div>
+
+          <h3 class="timeline-title soft-skills-title">💼 Soft Skills</h3>
+          <div class="soft-skills">
+            <span>Fast Learner</span>
+            <span>Problem Solver</span>
+            <span>Self-Motivated</span>
+            <span>Detail-Oriented</span>
+            <span>Team Player</span>
+            <span>Curious</span>
+          </div>
+
+          <a href="#" class="btn btn-primary resume-download-btn" download>
+            ⬇ Download Resume PDF
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">let's connect</div>
+      <h2 class="section-heading centered">Get In <em>Touch</em></h2>
+      <p class="contact-sub">Whether it's an internship opportunity, a collab idea, or just a friendly hello — my inbox is always open.</p>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <p>aj@example.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">💼</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <p>linkedin.com/in/aj.dev</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🐙</span>
+            <div>
+              <strong>GitHub</strong>
+              <p>github.com/aj.dev</p>
+            </div>
+          </div>
+          <div class="availability-badge">
+            <span class="pulse"></span> Available for internships & opportunities
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submitBtn">
+            Send Message 🚀
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">AJ<span class="dot">.</span></div>
+      <p>Built with ❤️ by Alex &mdash; Full Stack Developer in Training</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        <a href="mailto:aj@example.com">Email</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 AJ. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
